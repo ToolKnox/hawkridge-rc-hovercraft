@@ -1,0 +1,1676 @@
+{
+ "ok": false,
+ "mutation": "port",
+ "stl": {
+  "hull-front": {
+   "triangles": 7280,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -107.5,
+    -104.0,
+    0.0,
+    107.5,
+    104.0,
+    9.6
+   ],
+   "cad_bbox": [
+    -107.5,
+    -104.0,
+    0.0,
+    107.5,
+    104.0,
+    9.6
+   ],
+   "bbox_max_dev": 0.0,
+   "fits_bed": true,
+   "qty": 1,
+   "solid_cm3": 64.6,
+   "est_g": 80.1,
+   "est_min": 135.0
+  },
+  "hull-rear": {
+   "triangles": 5212,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -47.5,
+    -104.0,
+    0.0,
+    47.5,
+    104.0,
+    20.6
+   ],
+   "cad_bbox": [
+    -47.5,
+    -104.0,
+    0.0,
+    47.5,
+    104.0,
+    20.6
+   ],
+   "bbox_max_dev": 0.0,
+   "fits_bed": true,
+   "qty": 1,
+   "solid_cm3": 40.8,
+   "est_g": 50.6,
+   "est_min": 85.0
+  },
+  "lift-duct": {
+   "triangles": 14464,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -72.7951,
+    -72.05,
+    0.0,
+    72.7985,
+    72.05,
+    51.0
+   ],
+   "cad_bbox": [
+    -72.8,
+    -72.05,
+    0.0,
+    72.8,
+    72.05,
+    51.0
+   ],
+   "bbox_max_dev": 0.0049,
+   "fits_bed": true,
+   "qty": 1,
+   "solid_cm3": 47.0,
+   "est_g": 58.3,
+   "est_min": 98.0
+  },
+  "thrust-duct": {
+   "triangles": 13720,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -68.099,
+    -72.8,
+    0.0,
+    68.1,
+    72.8,
+    51.0
+   ],
+   "cad_bbox": [
+    -68.1,
+    -72.8,
+    0.0,
+    68.1,
+    72.8,
+    51.0
+   ],
+   "bbox_max_dev": 0.001,
+   "fits_bed": true,
+   "qty": 1,
+   "solid_cm3": 54.2,
+   "est_g": 67.2,
+   "est_min": 113.0
+  },
+  "intake-grille": {
+   "triangles": 9284,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -68.5909,
+    -72.3,
+    0.0,
+    68.5909,
+    72.3,
+    1.6
+   ],
+   "cad_bbox": [
+    -68.6,
+    -72.3,
+    0.0,
+    68.6,
+    72.3,
+    1.6
+   ],
+   "bbox_max_dev": 0.0091,
+   "fits_bed": true,
+   "qty": 2,
+   "solid_cm3": 7.2,
+   "est_g": 9.0,
+   "est_min": 15.0
+  },
+  "rudder": {
+   "triangles": 2116,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -14.0,
+    -5.0,
+    0.0,
+    14.0,
+    5.0,
+    100.0
+   ],
+   "cad_bbox": [
+    -14.0,
+    -5.0,
+    0.0,
+    14.0,
+    5.0,
+    100.0
+   ],
+   "bbox_max_dev": 0.0,
+   "fits_bed": true,
+   "qty": 1,
+   "solid_cm3": 6.6,
+   "est_g": 7.7,
+   "est_min": 13.0
+  },
+  "skirt-disc": {
+   "triangles": 1008,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -20.0,
+    -19.9938,
+    0.0,
+    20.0,
+    19.9938,
+    2.0
+   ],
+   "cad_bbox": [
+    -20.0,
+    -20.0,
+    0.0,
+    20.0,
+    20.0,
+    2.0
+   ],
+   "bbox_max_dev": 0.0062,
+   "fits_bed": true,
+   "qty": 1,
+   "solid_cm3": 2.5,
+   "est_g": 3.1,
+   "est_min": 5.0
+  }
+ },
+ "print_pose": {
+  "rule": "downward facets (nz < -0.72) above z 0.05 must be bridges <= 15.0 mm or ledges <= 2.0 mm; tolerance 1.0 mm2",
+  "parts": {
+   "hull-front": {
+    "bed_contact_mm2": 30472.5,
+    "downward_mm2": 25.2,
+    "regions": 4,
+    "unsupported_mm2": 0.0,
+    "worst": [
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       -107.5,
+       -105.1
+      ],
+      "y": [
+       90.8,
+       93.2
+      ],
+      "farthest_from_support_mm": 1.18,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       -107.5,
+       -105.1
+      ],
+      "y": [
+       48.8,
+       51.2
+      ],
+      "farthest_from_support_mm": 1.18,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       -107.5,
+       -105.1
+      ],
+      "y": [
+       -51.2,
+       -48.8
+      ],
+      "farthest_from_support_mm": 1.18,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       -107.5,
+       -105.1
+      ],
+      "y": [
+       -93.2,
+       -90.8
+      ],
+      "farthest_from_support_mm": 1.18,
+      "unsupported_mm2": 0.0
+     }
+    ],
+    "ok": true
+   },
+   "hull-rear": {
+    "bed_contact_mm2": 19399.7,
+    "downward_mm2": 25.2,
+    "regions": 4,
+    "unsupported_mm2": 0.0,
+    "worst": [
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       45.1,
+       47.5
+      ],
+      "y": [
+       90.8,
+       93.2
+      ],
+      "farthest_from_support_mm": 1.18,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       45.1,
+       47.5
+      ],
+      "y": [
+       48.8,
+       51.2
+      ],
+      "farthest_from_support_mm": 1.18,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       45.1,
+       47.5
+      ],
+      "y": [
+       -51.2,
+       -48.8
+      ],
+      "farthest_from_support_mm": 1.03,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.62,
+      "area_mm2": 6.31,
+      "x": [
+       45.1,
+       47.5
+      ],
+      "y": [
+       -93.2,
+       -90.8
+      ],
+      "farthest_from_support_mm": 1.18,
+      "unsupported_mm2": 0.0
+     }
+    ],
+    "ok": true
+   },
+   "lift-duct": {
+    "bed_contact_mm2": 3883.9,
+    "downward_mm2": 143.0,
+    "regions": 8,
+    "unsupported_mm2": 0.0,
+    "worst": [
+     {
+      "z": 3.3,
+      "area_mm2": 24.09,
+      "x": [
+       -7.9,
+       -1.5
+      ],
+      "y": [
+       -16.7,
+       -10.2
+      ],
+      "farthest_from_support_mm": 1.55,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 3.3,
+      "area_mm2": 24.09,
+      "x": [
+       -7.9,
+       -1.5
+      ],
+      "y": [
+       2.3,
+       8.8
+      ],
+      "farthest_from_support_mm": 1.55,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 3.3,
+      "area_mm2": 23.77,
+      "x": [
+       0.2,
+       6.6
+      ],
+      "y": [
+       -7.2,
+       -0.7
+      ],
+      "farthest_from_support_mm": 1.71,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 3.3,
+      "area_mm2": 23.77,
+      "x": [
+       -15.9,
+       -9.6
+      ],
+      "y": [
+       -7.2,
+       -0.7
+      ],
+      "farthest_from_support_mm": 1.71,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 7.0,
+      "area_mm2": 12.56,
+      "x": [
+       -43.0,
+       -39.0
+      ],
+      "y": [
+       -68.7,
+       -64.7
+      ],
+      "farthest_from_support_mm": 1.9,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 7.0,
+      "area_mm2": 12.56,
+      "x": [
+       -43.0,
+       -39.0
+      ],
+      "y": [
+       56.8,
+       60.8
+      ],
+      "farthest_from_support_mm": 1.8,
+      "unsupported_mm2": 0.0
+     }
+    ],
+    "ok": true
+   },
+   "thrust-duct": {
+    "bed_contact_mm2": 3983.7,
+    "downward_mm2": 191.9,
+    "regions": 9,
+    "unsupported_mm2": 0.0,
+    "worst": [
+     {
+      "z": 3.3,
+      "area_mm2": 24.09,
+      "x": [
+       -3.2,
+       3.2
+      ],
+      "y": [
+       -15.9,
+       -9.5
+      ],
+      "farthest_from_support_mm": 1.55,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 3.3,
+      "area_mm2": 24.09,
+      "x": [
+       -3.2,
+       3.2
+      ],
+      "y": [
+       3.1,
+       9.5
+      ],
+      "farthest_from_support_mm": 1.55,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 3.3,
+      "area_mm2": 23.77,
+      "x": [
+       4.9,
+       11.2
+      ],
+      "y": [
+       -6.4,
+       0.0
+      ],
+      "farthest_from_support_mm": 1.71,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 3.3,
+      "area_mm2": 23.77,
+      "x": [
+       -11.2,
+       -4.9
+      ],
+      "y": [
+       -6.4,
+       0.0
+      ],
+      "farthest_from_support_mm": 1.71,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 7.43,
+      "area_mm2": 21.64,
+      "x": [
+       38.6,
+       41.4
+      ],
+      "y": [
+       -72.8,
+       -65.8
+      ],
+      "farthest_from_support_mm": 1.39,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 21.43,
+      "area_mm2": 21.64,
+      "x": [
+       38.6,
+       41.4
+      ],
+      "y": [
+       -72.8,
+       -65.8
+      ],
+      "farthest_from_support_mm": 1.39,
+      "unsupported_mm2": 0.0
+     }
+    ],
+    "ok": true
+   },
+   "intake-grille": {
+    "bed_contact_mm2": 4522.5,
+    "downward_mm2": 0.0,
+    "regions": 0,
+    "unsupported_mm2": 0.0,
+    "worst": [],
+    "ok": true
+   },
+   "rudder": {
+    "bed_contact_mm2": 164.2,
+    "downward_mm2": 96.2,
+    "regions": 3,
+    "unsupported_mm2": 0.0,
+    "worst": [
+     {
+      "z": 1.8,
+      "area_mm2": 91.61,
+      "x": [
+       -8.3,
+       11.8
+      ],
+      "y": [
+       -3.8,
+       3.8
+      ],
+      "farthest_from_support_mm": 3.47,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.8,
+      "area_mm2": 2.27,
+      "x": [
+       -5.8,
+       -4.2
+      ],
+      "y": [
+       -0.8,
+       0.8
+      ],
+      "farthest_from_support_mm": 0.85,
+      "unsupported_mm2": 0.0
+     },
+     {
+      "z": 6.8,
+      "area_mm2": 2.27,
+      "x": [
+       -1.9,
+       -0.2
+      ],
+      "y": [
+       -0.8,
+       0.8
+      ],
+      "farthest_from_support_mm": 0.85,
+      "unsupported_mm2": 0.0
+     }
+    ],
+    "ok": true
+   },
+   "skirt-disc": {
+    "bed_contact_mm2": 1247.0,
+    "downward_mm2": 0.0,
+    "regions": 0,
+    "unsupported_mm2": 0.0,
+    "worst": [],
+    "ok": true
+   }
+  }
+ },
+ "print_total": {
+  "est_g": 285.0,
+  "est_h": 8.0,
+  "prints": 8
+ },
+ "parts": 70,
+ "interference": {
+  "pairs_checked": 153,
+  "overlaps": [
+   {
+    "a": "horn",
+    "b": "scr_horn_0",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper through the 1 mm horn hole"
+   },
+   {
+    "a": "horn",
+    "b": "scr_horn_1",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper through the 1 mm horn hole"
+   },
+   {
+    "a": "hull_front",
+    "b": "ins_skirt",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "hull_rear",
+    "b": "scr_servo_0",
+    "volume_mm3": 4.7949,
+    "declared": "M2 self-tapper cuts its thread in the 1.7 pilot"
+   },
+   {
+    "a": "hull_rear",
+    "b": "scr_servo_1",
+    "volume_mm3": 4.7949,
+    "declared": "M2 self-tapper cuts its thread in the 1.7 pilot"
+   },
+   {
+    "a": "ins_ear_0",
+    "b": "lift_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_ear_1",
+    "b": "lift_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_ear_2",
+    "b": "lift_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_grille_lift_0",
+    "b": "lift_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_grille_lift_1",
+    "b": "lift_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_grille_lift_2",
+    "b": "lift_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_grille_thrust_0",
+    "b": "thrust_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_grille_thrust_1",
+    "b": "thrust_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_grille_thrust_2",
+    "b": "thrust_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_rail_0",
+    "b": "thrust_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_rail_1",
+    "b": "thrust_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_rail_2",
+    "b": "thrust_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "ins_rail_3",
+    "b": "thrust_duct",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert melted into its pilot"
+   },
+   {
+    "a": "motor_lift",
+    "b": "prop_lift",
+    "volume_mm3": 235.6194,
+    "declared": "prop on the motor shaft (envelope)"
+   },
+   {
+    "a": "motor_lift",
+    "b": "scr_motor_lift_0",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "motor_lift",
+    "b": "scr_motor_lift_1",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "motor_lift",
+    "b": "scr_motor_lift_2",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "motor_lift",
+    "b": "scr_motor_lift_3",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "motor_thrust",
+    "b": "prop_thrust",
+    "volume_mm3": 235.6194,
+    "declared": "prop on the motor shaft (envelope)"
+   },
+   {
+    "a": "motor_thrust",
+    "b": "scr_motor_thrust_0",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "motor_thrust",
+    "b": "scr_motor_thrust_1",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "motor_thrust",
+    "b": "scr_motor_thrust_2",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "motor_thrust",
+    "b": "scr_motor_thrust_3",
+    "volume_mm3": 23.3263,
+    "declared": "screw thread in the motor base"
+   },
+   {
+    "a": "rudder",
+    "b": "scr_horn_0",
+    "volume_mm3": 3.6615,
+    "declared": "M2 self-tapper cuts its thread in the 1.7 pilot"
+   },
+   {
+    "a": "rudder",
+    "b": "scr_horn_1",
+    "volume_mm3": 3.6615,
+    "declared": "M2 self-tapper cuts its thread in the 1.7 pilot"
+   },
+   {
+    "a": "scr_spline",
+    "b": "servo",
+    "volume_mm3": 3.1416,
+    "declared": "spline screw in the servo output shaft"
+   }
+  ],
+  "undeclared": []
+ },
+ "holes": [
+  {
+   "item": "bolt_joint_0",
+   "parts": [
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "bolt_joint_1",
+   "parts": [
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "bolt_joint_2",
+   "parts": [
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "bolt_joint_3",
+   "parts": [
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_ear_0",
+   "parts": [
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_ear_1",
+   "parts": [
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_ear_2",
+   "parts": [
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_rail_0",
+   "parts": [
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_rail_1",
+   "parts": [
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_rail_2",
+   "parts": [
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_rail_3",
+   "parts": [
+    {
+     "part": "hull_rear",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_lift_0",
+   "parts": [
+    {
+     "part": "lift_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_lift_1",
+   "parts": [
+    {
+     "part": "lift_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_lift_2",
+   "parts": [
+    {
+     "part": "lift_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_lift_3",
+   "parts": [
+    {
+     "part": "lift_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_grille_lift_0",
+   "parts": [
+    {
+     "part": "grille_lift",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_grille_lift_1",
+   "parts": [
+    {
+     "part": "grille_lift",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_grille_lift_2",
+   "parts": [
+    {
+     "part": "grille_lift",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "lift_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_thrust_0",
+   "parts": [
+    {
+     "part": "thrust_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_thrust_1",
+   "parts": [
+    {
+     "part": "thrust_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_thrust_2",
+   "parts": [
+    {
+     "part": "thrust_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_motor_thrust_3",
+   "parts": [
+    {
+     "part": "thrust_duct",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 6.5,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_grille_thrust_0",
+   "parts": [
+    {
+     "part": "grille_thrust",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_grille_thrust_1",
+   "parts": [
+    {
+     "part": "grille_thrust",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_grille_thrust_2",
+   "parts": [
+    {
+     "part": "grille_thrust",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "thrust_duct",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_servo_0",
+   "parts": [
+    {
+     "part": "hull_rear",
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_servo_1",
+   "parts": [
+    {
+     "part": "hull_rear",
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_horn_0",
+   "parts": [
+    {
+     "part": "rudder",
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_horn_1",
+   "parts": [
+    {
+     "part": "rudder",
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_spline",
+   "parts": [
+    {
+     "part": "rudder",
+     "hole_d": 5.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "item": "scr_skirt",
+   "parts": [
+    {
+     "part": "skirt_disc",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "hull_front",
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    {
+     "part": "hull_front",
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "holes_worst_offset": 0.0,
+ "rudder_sweep": {
+  "steps": 71,
+  "min_clear": 1.9799,
+  "worst": [
+   35.0,
+   "rudder",
+   "servo"
+  ],
+  "range_deg": [
+   -35.0,
+   35.0
+  ],
+  "near": [
+   "thrust_duct",
+   "motor_thrust",
+   "scr_motor_thrust_0",
+   "scr_motor_thrust_1",
+   "scr_motor_thrust_2",
+   "scr_motor_thrust_3",
+   "servo"
+  ]
+ },
+ "prop_tips": {
+  "prop_d_max": 130.0,
+  "clearances": {
+   "lift": {
+    "duct": 1.5,
+    "grille": 1.8
+   },
+   "thrust": {
+    "duct": 1.5,
+    "grille": 1.8
+   }
+  }
+ },
+ "keepouts": {
+  "count": 4,
+  "blocked": [
+   {
+    "name": "usb_plug_0",
+    "hits": [
+     [
+      "hull_front",
+      12.96
+     ],
+     [
+      "hull_rear",
+      5.4
+     ],
+     [
+      "nut_joint_3",
+      0.003
+     ]
+    ]
+   },
+   {
+    "name": "usb_plug_1",
+    "hits": [
+     [
+      "hull_front",
+      9.72
+     ],
+     [
+      "hull_rear",
+      4.05
+     ]
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "name": "usb_plug_0",
+    "hits": [
+     [
+      "hull_front",
+      12.96
+     ],
+     [
+      "hull_rear",
+      5.4
+     ],
+     [
+      "nut_joint_3",
+      0.003
+     ]
+    ]
+   },
+   {
+    "name": "usb_plug_1",
+    "hits": [
+     [
+      "hull_front",
+      9.72
+     ],
+     [
+      "hull_rear",
+      4.05
+     ]
+    ]
+   },
+   {
+    "name": "dupont_a",
+    "hits": []
+   },
+   {
+    "name": "dupont_b",
+    "hits": []
+   }
+  ]
+ },
+ "tool_access": {
+  "rule": ">= 40.0 mm straight shaft (r 1.5) from the head",
+  "rows": [
+   {
+    "screw": "bolt_joint_0",
+    "step": "2 join the hull halves",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "bolt_joint_1",
+    "step": "2 join the hull halves",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "bolt_joint_2",
+    "step": "2 join the hull halves",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "bolt_joint_3",
+    "step": "2 join the hull halves",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_ear_0",
+    "step": "4 ducts onto the hull",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_ear_1",
+    "step": "4 ducts onto the hull",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_ear_2",
+    "step": "4 ducts onto the hull",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_rail_0",
+    "step": "4 ducts onto the hull",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_rail_1",
+    "step": "4 ducts onto the hull",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_rail_2",
+    "step": "4 ducts onto the hull",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_rail_3",
+    "step": "4 ducts onto the hull",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_lift_0",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_lift_1",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_lift_2",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_lift_3",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_grille_lift_0",
+    "step": "12 props and grilles",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_grille_lift_1",
+    "step": "12 props and grilles",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_grille_lift_2",
+    "step": "12 props and grilles",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_thrust_0",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_thrust_1",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_thrust_2",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_motor_thrust_3",
+    "step": "3 motors onto the ducts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_grille_thrust_0",
+    "step": "12 props and grilles",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_grille_thrust_1",
+    "step": "12 props and grilles",
+    "free_mm": 57.0,
+    "first_hit": "lift_duct"
+   },
+   {
+    "screw": "scr_grille_thrust_2",
+    "step": "12 props and grilles",
+    "free_mm": 57.0,
+    "first_hit": "lift_duct"
+   },
+   {
+    "screw": "scr_servo_0",
+    "step": "5 servo into its posts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_servo_1",
+    "step": "5 servo into its posts",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_horn_0",
+    "step": "8a horn onto the rudder (in hand)",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_horn_1",
+    "step": "8a horn onto the rudder (in hand)",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_spline",
+    "step": "8b rudder onto the servo",
+    "free_mm": 60.0,
+    "first_hit": null
+   },
+   {
+    "screw": "scr_skirt",
+    "step": "10 skirt centre pin",
+    "free_mm": 60.0,
+    "first_hit": null
+   }
+  ],
+  "tool_order": "guide"
+ },
+ "lift": {
+  "cushion_area_m2": 0.06383,
+  "cushion_pressure_pa": 90.0,
+  "prop_disc_m2": 0.01267,
+  "thrust_needed_g": 116.2,
+  "thrust_power_matched_8v_g": 212.5,
+  "thrust_power_matched_nominal_g": 181.8,
+  "thrust_lower_bound_nominal_g": 117.9,
+  "lift_cap": 1.0,
+  "margin_at_cap": 1.564,
+  "margin_lower_bound": 1.014,
+  "rule": "lift fan pressure T/A_disc >= 1.5 x cushion pressure W/A_cushion at 7.4 V"
+ },
+ "layout": {
+  "footprint_mm (x, y) incl. inflated skirt": {
+   "value": [
+    320.0,
+    218.0
+   ],
+   "ok": true
+  },
+  "all_up_mass_g (printed estimate + bought)": {
+   "value": [
+    585.7,
+    285.0,
+    300.7
+   ],
+   "ok": true
+  },
+  "cog_vs_cushion_centroid_mm (dx, dy)": {
+   "value": [
+    -7.3,
+    -5.7
+   ],
+   "ok": true
+  },
+  "cog_mm": {
+   "value": [
+    -7.3,
+    -5.7,
+    22.4
+   ],
+   "ok": true
+  },
+  "lift_margin (power-matched maker row, nominal V, at the lift cap)": {
+   "value": 1.564,
+   "ok": true
+  },
+  "current_at_caps_A (motors, 5 V rail, total) vs fuse": {
+   "value": [
+    10.67,
+    0.76,
+    11.42,
+    15.0
+   ],
+   "ok": true
+  },
+  "current_both_full_A (no caps) <= fuse": {
+   "value": 14.87,
+   "ok": true
+  },
+  "servo_pulse_us at the rudder limits": {
+   "value": [
+    1306,
+    1694
+   ],
+   "ok": true
+  },
+  "grille_radial_gaps_mm (intake, outlet) <= finger limit": {
+   "value": [
+    8.4,
+    10.4
+   ],
+   "ok": true
+  }
+ },
+ "failures": [
+  "port/keep-out usb_plug_0 hit by [('hull_front', 12.96), ('hull_rear', 5.4), ('nut_joint_3', 0.003)]",
+  "port/keep-out usb_plug_1 hit by [('hull_front', 9.72), ('hull_rear', 4.05)]"
+ ]
+}

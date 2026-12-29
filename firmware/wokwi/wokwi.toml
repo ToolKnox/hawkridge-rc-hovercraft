@@ -1,0 +1,6 @@
+# Wokwi simulation of the RC hovercraft firmware (Wokwi for VS Code or the Wokwi CLI).
+# Build first: arduino-cli compile --fqbn esp32:esp32:esp32s3:CDCOnBoot=cdc --output-dir firmware/build firmware/rc_hovercraft
+[wokwi]
+version = 1
+firmware = '../build/rc_hovercraft.ino.merged.bin'
+elf = '../build/rc_hovercraft.ino.elf'

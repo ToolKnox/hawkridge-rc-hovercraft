@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "author": "Hawkridge",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "vbat",
+      "top": -130,
+      "left": -230,
+      "attrs": {
+        "value": "569"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "esc_lift",
+      "top": -40,
+      "left": 260,
+      "attrs": {
+        "hornColor": "#777"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "esc_thrust",
+      "top": 70,
+      "left": 260,
+      "attrs": {
+        "hornColor": "#2a2"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "rudder",
+      "top": 180,
+      "left": 260,
+      "attrs": {
+        "hornColor": "#28c"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "vbat:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "vbat:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "vbat:SIG",
+      "esp:1",
+      "orange",
+      []
+    ],
+    [
+      "esc_lift:PWM",
+      "esp:4",
+      "green",
+      []
+    ],
+    [
+      "esc_lift:V+",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "esc_lift:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esc_thrust:PWM",
+      "esp:5",
+      "yellow",
+      []
+    ],
+    [
+      "esc_thrust:V+",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "esc_thrust:GND",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "rudder:PWM",
+      "esp:6",
+      "orange",
+      []
+    ],
+    [
+      "rudder:V+",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "rudder:GND",
+      "esp:GND.4",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
