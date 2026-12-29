@@ -150,6 +150,8 @@ slider's 100 % is the thrust cap (80 % of full throttle).
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-rc-hovercraft/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=rc-hovercraft)
 - [Bill of Material (PDF)](docs/RC%20Hovercraft%20-%20Indoor%20Air-Cushion%20Craft%20with%20Phone%20Control%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/RC%20Hovercraft%20-%20Indoor%20Air-Cushion%20Craft%20with%20Phone%20Control%20-%20Build%20Guide.pdf)
 
